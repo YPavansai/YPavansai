@@ -1,24 +1,28 @@
-# 💫 About Me:
-## 🚀 About Me<br><br>🔭 **I’m currently working on**<br>AI-powered applications using **Computer Vision, Deep Learning, Django, React, and Generative AI**.<br><br>👯 **I’m looking to collaborate on**<br>Open-source projects, AI/ML applications, Computer Vision projects, and innovative full-stack products.<br><br>🤝 **I’m looking for help with**<br>Building production-ready AI systems, scalable architectures, MLOps, and turning experimental ML projects into real-world products.<br><br>🌱 **I’m currently learning**<br>**Generative AI, LLMs, RAG, Agentic AI, Cloud AI, MLOps, Kubernetes, and advanced Deep Learning.**<br><br>💬 **Ask me about**<br>**Python, Machine Learning, Deep Learning, Computer Vision, React, Django, Java, Spring Boot, and AI project development.**<br><br>⚡ **Fun fact**<br>I’d rather build a project to understand a technology than watch 20 tutorials about it. 🚀<br>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ypavansai"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=ypavansai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=ypavansai&mode=dark&v=2026-11-11" width="100%" alt="YPavanSai2223's repositories as a metro map, one line per language" />
+</picture></a>
 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pavan_.chowdary_22) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pavan-sai-45593a332/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavan222318@gmail.com) 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=ypavansai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=ypavansai&mode=dark&v=2026-11-11" width="100%" alt="About YPavanSai2223: Open-source maintainer" />
+</picture>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=YPavansai\&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=YPavansai\&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=YPavansai\&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/YPavansai/CarReatals"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=0&r=CarReatals&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=0&r=CarReatals&mode=dark&v=2026-11-11" width="49%" alt="CarReatals: " /></picture></a> <a href="https://github.com/YPavansai/pavan-gpt"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=1&r=pavan-gpt&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=1&r=pavan-gpt&mode=dark&v=2026-11-11" width="49%" alt="pavan-gpt: " /></picture></a>
+<a href="https://github.com/YPavansai/Attendance"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=2&r=Attendance&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=2&r=Attendance&mode=dark&v=2026-11-11" width="49%" alt="Attendance: " /></picture></a> <a href="https://github.com/YPavansai/heart-disease-prediction"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=3&r=heart-disease-prediction&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=ypavansai&i=3&r=heart-disease-prediction&mode=dark&v=2026-11-11" width="49%" alt="heart-disease-prediction: " /></picture></a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=ypavansai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=ypavansai&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, Python, CSS, TypeScript, Java, HTML" />
+</picture>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=YPavansai\&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=ypavansai&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=ypavansai&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
-[![](https://komarev.com/ghpvc/?username=YPavansai\&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://github.com/ypavansai">GitHub</a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ypavansai">GitSkins</a></sub>
